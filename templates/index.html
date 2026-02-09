@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ортопедична подушка з масажним ефектом</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-card">
+        <span class="badge">ХІТ ПРОДАЖУ • -30%</span>
+
+        <h1>Ортопедична подушка<br>з масажним ефектом</h1>
+        <p class="subtitle">
+            Комфортний сон без болю в шиї та напруження
+        </p>
+
+        <div class="price">
+            <span class="old">785 грн</span>
+            <span class="new">550 грн</span>
+        </div>
+
+        <div class="timer">
+            До кінця акції: <span id="time">00:00:00</span>
+        </div>
+
+        <a href="#order" class="btn-primary">Замовити зараз</a>
+    </div>
+</header>
+
+<!-- PHOTOS -->
+<section id="photo" class="section">
+    <h2>Фото товару</h2>
+
+    <div class="photo-scroll">
+        <img src="{{ url_for('static', filename='images/product/p1.jpg') }}">
+        <img src="{{ url_for('static', filename='images/product/p2.jpg') }}">
+        <img src="{{ url_for('static', filename='images/product/p3.jpg') }}">
+        <img src="{{ url_for('static', filename='images/product/p4.jpg') }}">
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section gray">
+    <h2>Переваги подушки</h2>
+
+    <div class="cards">
+        <div class="card">✔ Природний ортопедичний ефект</div>
+        <div class="card">✔ Масажний ефект для шиї</div>
+        <div class="card">✔ Підходить для будь-якої пози сну</div>
+        <div class="card">✔ Гіпоалергенні матеріали</div>
+        <div class="card">✔ Для жінок, чоловіків і підлітків</div>
+        <div class="card">✔ Зручна вдома та в подорожах</div>
+    </div>
+</section>
+
+<!-- DESCRIPTION -->
+<section id="description" class="section">
+    <h2>Опис товару</h2>
+
+    <p>
+        Ортопедична подушка з масажним ефектом створена для тих,
+        хто піклується про своє здоров’я та якість сну.
+    </p>
+
+    <p>
+        Завдяки анатомічній формі подушка підтримує правильне
+        положення шиї та хребта, знімає напруження і дарує
+        відчуття розслаблення, ніби після легкого масажу.
+    </p>
+
+    <p>
+        Підійде для щоденного використання вдома, у поїздках
+        та стане чудовим подарунком для близьких.
+    </p>
+</section>
+
+<!-- CHARACTERISTICS -->
+<section id="characteristic" class="section gray">
+    <h2>Характеристики</h2>
+
+    <ul class="specs">
+        <li><b>Розмір:</b> 45 × 72 × 6 см</li>
+        <li><b>Вага:</b> 0,9 кг</li>
+        <li><b>Колір:</b> білий</li>
+        <li><b>Форма:</b> анатомічна</li>
+        <li><b>Особливості:</b> гіпоалергенна, ергономічна</li>
+        <li><b>Чохол:</b> стьобаний</li>
+    </ul>
+</section>
+
+<!-- REVIEWS -->
+<section id="feedback" class="section">
+    <h2>Відгуки покупців</h2>
+
+    <div class="reviews">
+        <img src="{{ url_for('static', filename='images/reviews/r1.jpg') }}">
+        <img src="{{ url_for('static', filename='images/reviews/r2.jpg') }}">
+        <img src="{{ url_for('static', filename='images/reviews/r3.jpg') }}">
+        <img src="{{ url_for('static', filename='images/reviews/r4.jpg') }}">
+    </div>
+</section>
+
+<!-- HOW TO ORDER -->
+<section class="section gray">
+    <h2>Як замовити</h2>
+
+    <ol class="steps">
+        <li>Залишаєте заявку на сайті</li>
+        <li>Менеджер зв’язується з вами</li>
+        <li>Доставка Новою Поштою 1–3 дні</li>
+        <li>Оплата при отриманні</li>
+    </ol>
+</section>
+
+<!-- ORDER -->
+<section id="order" class="section order">
+    <h2>Оформити замовлення</h2>
+
+    <form method="POST">
+        <input type="text" name="name" placeholder="Ваше ім’я" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <textarea name="delivery" placeholder="Місто та відділення Нової Пошти" required></textarea>
+
+        <button type="submit">Замовити за 550 грн</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 • Ортопедична подушка
+</footer>
+
+</body>
+</html>
